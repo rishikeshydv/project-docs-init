@@ -1,4 +1,4 @@
-# project-doc-init
+# project-docs-init
 
 A Claude skill that scaffolds a new project's foundational docs before any code
 is written: `CLAUDE.md`, `docs/PROD-SPEC.md`, `docs/ARCHITECTURE.md`, and
@@ -19,12 +19,12 @@ is written: `CLAUDE.md`, `docs/PROD-SPEC.md`, `docs/ARCHITECTURE.md`, and
 ## Usage
 
 Trigger it by asking to set up project docs, kick off a new project, or
-scaffold a repo — or by name: "run project-doc-init."
+scaffold a repo — or by name: "run project-docs-init."
 
 ## Files
 
 ```
-project-doc-init/
+project-docs-init/
 ├── SKILL.md
 ├── README.md
 └── templates/

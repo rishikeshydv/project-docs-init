@@ -1,5 +1,5 @@
 ---
-name: project-doc-init
+name: project-docs-init
 description: Create a personalized CLAUDE.md, docs/PROD-SPEC.md, docs/ARCHITECTURE.md, and docs/MILESTONES.md at the start of a new project, before any code is written. Trigger on phrases like "set up project docs," "new project," "project kickoff," "scaffold this project," or when CLAUDE.md/PROD-SPEC.md/ARCHITECTURE.md/MILESTONES.md don't yet exist and the user is about to start building.
 ---
 
