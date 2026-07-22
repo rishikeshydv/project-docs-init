@@ -13,10 +13,10 @@ structure, not just its "vibe."
 
 | Output file            | Template               |
 |-------------------------|------------------------|
-| `CLAUDE.md`             | `templates/claude.md`      |
-| `docs/PROD-SPEC.md`     | `templates/prod-spec.md`   |
-| `docs/ARCHITECTURE.md`  | `templates/architecture.md`|
-| `docs/MILESTONES.md`    | `templates/milestones.md`  |
+| `CLAUDE.md`             | `templates/CLAUDE.md`      |
+| `docs/PROD-SPEC.md`     | `templates/PROD-SPEC.md`   |
+| `docs/ARCHITECTURE.md`  | `templates/ARCHITECTURE.md`|
+| `docs/MILESTONES.md`    | `templates/MILESTONES.md`  |
 
 ## Step 0 — Check for existing files
 
